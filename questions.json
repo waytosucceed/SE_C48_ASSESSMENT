@@ -1,0 +1,399 @@
+{
+  "heading": "SE6Math_C48",
+  "topics": [
+    {
+      "heading": "ASSESSMENT",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "A rectangular fish tank is 80 cm long and 50 cm wide. It needs to be filled with water up to a height of 40 cm.<br>How much water will be required to fill it completely?<br>(1 m³ = 1000 litres)",
+    "options": [
+      { "text": "0.12 m³" },
+      { "text": "0.14 m³" },
+      { "text": "0.16 m³" },
+      { "text": "0.18 m³" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "A packaging company is designing a rectangular cardboard box whose length, width, and height are in the ratio 6 : 4 : 3.<br>They want to wrap a decorative sheet all around the sides of the box, leaving the top and bottom open.<br>If the total surface area of the box is 3,888 cm², then what should be the height of the sheet so that it can wrap perfectly once around the box (covering all four sides exactly once)?",
+    "options": [
+      { "text": "9 cm" },
+      { "text": "12 cm" },
+      { "text": "15 cm" },
+      { "text": "18 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "A runner covers ⅓ of a marathon at 8 km/h and the remaining ⅔ at 12 km/h. Find the average speed for the entire marathon.",
+    "options": [
+      { "text": "9 km/h" },
+      { "text": "10.2 km/h" },
+      { "text": "10.5 km/h" },
+      { "text": "11 km/h" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "A truck travels the first 120 km at 60 km/h. The driver then takes a 30-minute tea break before continuing the journey. He drives the next 180 km at 90 km/h. What is the truck’s speed for the entire trip?",
+    "options": [
+      { "text": "66.66 km/h" },
+      { "text": "72 km/h" },
+      { "text": "66.76 km/h" },
+      { "text": "78 km/h" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "A rectangular hall is 12 m long, 10 m wide, and 4 m high.<br>The walls and ceiling are to be painted at $8 per m², but the floor is to be carpeted at $25 per m².<br>What will be the total cost for painting and carpeting?",
+    "options": [
+      { "text": "$2,600" },
+      { "text": "$3,480" },
+      { "text": "$4,440" },
+      { "text": "$5,368" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "A gardener, Daniel, walks from his house to a nursery at 3 km/h, but he arrives 15 minutes late. If he had walked 1.5 km/h faster, he would have arrived 5 minutes early. Find the distance between Daniel’s house and the nursery.",
+    "options": [
+      { "text": "3.6 km" },
+      { "text": "3 km" },
+      { "text": "4 km" },
+      { "text": "4.5 km" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "A car covers 30% of a journey at 50 km/h and the remaining at 70 km/h. If the total time taken is 4.5 hours, find the total distance.",
+    "options": [
+      { "text": "285.15 km" },
+      { "text": "300 km" },
+      { "text": "315 km" },
+      { "text": "281.25 km" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "Work out the surface area of the prism with the net given below. The width of each rectangle is half its length. Also, the heights of both triangles is same as its base.<br><img width='35%' src='./assests/images/4.png'>",
+    "options": [
+      { "text": "2800 m²" },
+      { "text": "28.00 m²" },
+      { "text": "2.800 m²" },
+      { "text": "0.2800 m²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Amelia can complete one painting in 90 minutes, while Chloe can complete a painting twice as fast. In the art studio, there is only one workspace, and it takes 10 minutes to prepare the paints before starting. If they begin at 9:30 AM, by what time will Amelia have completed 3 paintings and Chloe have completed 4 paintings?",
+    "options": [
+      { "text": "4:40 PM" },
+      { "text": "4:35 PM" },
+      { "text": "5:40 PM" },
+      { "text": "5:10 PM" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "Two friends, Ella and Nathan, drive along the same highway. Their speeds are in the ratio 7:6. Ella covers 140 km in 2 hours. How long will Nathan take to cover the same distance?",
+    "options": [
+      { "text": "2.25 hours" },
+      { "text": "2.33 hours" },
+      { "text": "2.5 hours" },
+      { "text": "2.75 hours" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Liam cycles ⅖ of a route at 16 km/h and the remaining ⅗ at 20 km/h. If the total route is 50 km, find the total time taken.",
+    "options": [
+      { "text": "2.57 hours" },
+      { "text": "2.65 hours" },
+      { "text": "2.75 hours" },
+      { "text": "2.85 hours" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "A train travels 180 km in 1.5 hours. Another train travels 90 km in 60 minutes. Which train has the higher speed in km/h?",
+    "options": [
+      { "text": "First train" },
+      { "text": "Second train" },
+      { "text": "Both have same speed" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "A train speeds past the platform at 25 m/s, taking 24 seconds to completely clear a 450 m platform. Find the train’s length.",
+    "options": [
+      { "text": "150 m" },
+      { "text": "160 m" },
+      { "text": "170 m" },
+      { "text": "180 m" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "A tram 200 m long passes a light post in 15 seconds. Find its speed.",
+    "options": [
+      { "text": "45 km/h" },
+      { "text": "48 km/h" },
+      { "text": "50 km/h" },
+      { "text": "52 km/h" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "A 140 m long cart passes a bridge at a speed of 20 m/s in 22 seconds. Find the length of the bridge.",
+    "options": [
+      { "text": "280 m" },
+      { "text": "300 m" },
+      { "text": "320 m" },
+      { "text": "340 m" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Two friends, Mia and Ethan, share one pizza oven. Each pizza requires 25 minutes of dough prep and 35 minutes of baking. Mia wants to make two pizzas, and Ethan wants to make three pizzas. They start at 9:00 AM. By what time will all five pizzas be ready?",
+    "options": [
+      { "text": "12:20 AM" },
+      { "text": "12:20 PM" },
+      { "text": "12:00 PM" },
+      { "text": "11:50 PM" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "A passenger observes that a train 180 m long, moving at 90 km/h, passes a stationary train of 120 m in 15 seconds. Does the observation seem correct?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No, it should take more time" },
+      { "text": "No, it should take less time" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Some identical cubes of side 1 cm are joined to make the solid shown. Find the surface area of the solid.<br><img width='30%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "20 cm²" },
+      { "text": "40 cm²" },
+      { "text": "44 cm²" },
+      { "text": "48 cm²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "A city bus passes a large roadside billboard in 8 seconds while moving at a speed of 54 km/h. Find the length of the bus.",
+    "options": [
+      { "text": "110 m" },
+      { "text": "115 m" },
+      { "text": "120 m" },
+      { "text": "125 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "A lorry 15 m long passes halfway across a warehouse gate 12 m wide. The lorry moves at 12 m/s. How many seconds after the front of the lorry reaches the gate will it have passed half of the gate width completely?",
+    "options": [
+      { "text": "0.25 s" },
+      { "text": "0.50 s" },
+      { "text": "0.75 s" },
+      { "text": "1.75 s" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": "The surface of the shaded part is 64 cm². Find the volume of the given shape formed by 8 same cubes.<br><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "512 cm³" },
+      { "text": "550 cm³" },
+      { "text": "600 cm³" },
+      { "text": "650 cm³" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "A person walks around a rectangular park at 6 km/h and completes one full round in 30 minutes. He has to fence the park using rope and wooden poles. He plans to put up two rows of rope all around the park. How much rope is needed?",
+    "options": [
+      { "text": "6 km" },
+      { "text": "5.5 km" },
+      { "text": "3 km" },
+      { "text": "9 km" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "A car is 2 m longer than another car that is 2 m long. If both cars drive at 10 m/s, how many seconds will the longer car take to completely pass a signal pole after its nose touches it?",
+    "options": [
+      { "text": "0.35 s" },
+      { "text": "0.40 s" },
+      { "text": "0.42 s" },
+      { "text": "0.45 s" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "A sports car 5 m long is passing a 10 m wide advertisement board. The car travels 90 km in 90 mins. Find the time it takes for the front of the car to reach the midpoint of the board, after it just touches the board edge.",
+    "options": [
+      { "text": "0.25 s" },
+      { "text": "0.28 s" },
+      { "text": "0.30 s" },
+      { "text": "0.33 s" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "Zal has a rectangular box whose height is equal to its width, and length is twice the width.<br><img width='40%' src='./assests/images/7.png'><br> He also has small cubes, each of side 4 cm. He wants to completely fill the box using these small cubes, without leaving any space or cutting any cube. Will he be able to fill the box exactly with these cubes?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Cannot be determined" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 26,
+    "question": "A student walks from home at 4 km/h and reaches school 10 minutes late. If he walks at 6 km/h, he reaches 10 minutes early. What is the distance from his home to school?",
+    "options": [
+      { "text": "3 km" },
+      { "text": "3.5 km" },
+      { "text": "4.5 km" },
+      { "text": "4 km" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 27,
+    "question": "What three-dimensional object does this net represent when folded?<br><img width='30%' src='./assests/images/8.png'><br><br>",
+    "options": [
+      { "image": "./assests/option/9.png" },
+      { "image": "./assests/option/10.png" },
+      { "image": "./assests/option/11.png" },
+      { "image": "./assests/option/12.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 28,
+    "question": "A car covers 250 m in 25 seconds, while a runner travels 7 km in 8 minutes. Who has the higher speed?",
+    "options": [
+      { "text": "Runner is faster" },
+      { "text": "Car is faster" },
+      { "text": "Both have the same speed" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": "A bus 12 m long is initially touching a stationary train 36 m long. It moves at 18 m/s towards the train. Just as the front of the bus reaches the train’s front, the driver applies brakes. The bus moves forward only until its midpoint aligns with the train’s front edge, then reverses to its starting point. How much total distance did the bus travel?",
+    "options": [
+      { "text": "50 m" },
+      { "text": "40 m" },
+      { "text": "48 m" },
+      { "text": "35 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 30,
+    "question": "Ethan is four times as efficient as Liam, and together they complete a garden in 4 days. In how many days will Ethan alone finish the garden?",
+    "options": [
+      { "text": "5 days" },
+      { "text": "9 days" },
+      { "text": "12 days" },
+      { "text": "16 days" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 31,
+    "question": "Sophia can paint a mural in 15 days, and Olivia can paint the same mural in 25 days. They start together, but Sophia leaves after 5 days. How long will Olivia take alone to finish the remaining work?",
+    "options": [
+      { "text": "Exactly 11 days" },
+      { "text": "Exactly 12 days" },
+      { "text": "More than 11 days" },
+      { "text": "Less than 11 days" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 32,
+    "question": "What will the shape look like when viewed from front?<br><img width='30%' src='./assests/images/13.png'><br><br>",
+    "options": [
+      { "image": "./assests/option/15.png" },
+      { "image": "./assests/option/16.png" },
+      { "image": "./assests/option/17.png" },
+      { "image": "./assests/option/18.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 33,
+    "question": "A fountain fills in 6 hours using a pipe. However, due to a small leak at the bottom, the fountain fills in 8 hours. When the fountain is full, in how much time will it be emptied by the leak alone?",
+    "options": [
+      { "text": "22 hours" },
+      { "text": "24 hours" },
+      { "text": "30 hours" },
+      { "text": "34 hours" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 34,
+    "question": "Mason, Liam, and Zoe can complete a project in 4 days, 6 days, and 12 days, respectively. If they work together and earn $360 for the project, how should the payment be divided among them?",
+    "options": [
+      { "text": "$180, $120, $60" },
+      { "text": "$150, $120, $90" },
+      { "text": "$160, $120, $80" },
+      { "text": "$170, $120, $70" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "question": "If the paper is folded as per the diagram and specific shapes are punched out, what pattern will appear when the paper is unfolded?<br><img width='40%' src='./assests/images/19.png'><br><br>",
+    "options": [
+      { "image": "./assests/option/20.png" },
+      { "image": "./assests/option/21.png" },
+      { "image": "./assests/option/22.png" },
+      { "image": "./assests/option/23.png" }
+    ],
+    "answer": 3
+  }
+]
+
+
+
+
+    }
+  ]
+}
